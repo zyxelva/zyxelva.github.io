@@ -1,0 +1,1 @@
+!function(){function t(t,n){try{const e=localStorage.getItem(t);return null===e?n:e}catch(t){return n}}function n(t,n){try{localStorage.setItem(t,n)}catch(t){}}window.Utils={lsGet:t,lsSet:n},window.lsGet=t,window.lsSet=n}();
